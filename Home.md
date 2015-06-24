@@ -18,7 +18,7 @@ Requests/sec:     44.05
 Transfer/sec:    574.41KB
 ```
 
-**Result**: 44.05 requests/second
+**Result**: 44.05 requests/second (370 req/s on MBA i7/Drupal VM)
 
 ### `ab` authenticated session test
 
@@ -68,4 +68,4 @@ Percentage of the requests served within a certain time (ms)
  100%   1689 (longest request)
 ```
 
-**Result**: 3.37 requests/second
+**Result**: 3.37 requests/second (30 req/s on MBA i7/Drupal VM)
