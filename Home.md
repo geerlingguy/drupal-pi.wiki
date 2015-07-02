@@ -1,4 +1,4 @@
-Welcome to the drupal-pi wiki!
+Welcome to the `drupal-pi` wiki!
 
 ## Benchmarks
 
@@ -18,7 +18,15 @@ Requests/sec:     44.05
 Transfer/sec:    574.41KB
 ```
 
-**Result**: 44.05 requests/second (370 req/s on MBA i7/Drupal VM)
+**Result**: 44.05 requests/second
+
+**Comparison**:
+
+Device / Specs | Result
+-------------- | ------
+Raspberry Pi model 2 B (4 CPU) | 44.05 req/s
+Raspberry Pi model 1 B+ (1 CPU) | 7.86 req/s
+MacBook Air i7 (4 CPU, Drupal VM) | 370 req/s
 
 ### `ab` authenticated session test
 
@@ -69,3 +77,9 @@ Percentage of the requests served within a certain time (ms)
 ```
 
 **Result**: 3.37 requests/second (30 req/s on MBA i7/Drupal VM)
+
+Device / Specs | Result
+-------------- | ------
+Raspberry Pi model 2 B (4 CPU) | 3.37 req/s
+Raspberry Pi model 1 B+ (1 CPU) | 0.58 req/s
+MacBook Air i7 (4 CPU, Drupal VM) | 30 req/s
