@@ -2,7 +2,7 @@ Welcome to the `drupal-pi` wiki!
 
 ## Benchmarks
 
-Here are some benchmarks of Drupal 8 running on the Raspberry Pi 2 (all tests using standard profile on the front page with the login block disabled, using Drupal 8 HEAD as of June 23, 2015):
+Here are some benchmarks of Drupal 8 running on the Raspberry Pi 2 on PHP 5.4 (all tests using standard profile on the front page with the login block disabled, using Drupal 8 HEAD as of June 23, 2015):
 
 ### `wrk` 30s load test
 
@@ -22,11 +22,12 @@ Transfer/sec:    574.41KB
 
 **Comparison**:
 
-Device / Specs | Result
--------------- | ------
-Raspberry Pi model 2 B (4 CPU) | 44.05 req/s
-Raspberry Pi model 1 B+ (1 CPU) | 7.86 req/s
-MacBook Air i7 (4 CPU, Drupal VM) | 370 req/s
+Device / Specs | PHP Version | Result
+-------------- | ----------- | ------
+Raspberry Pi model 2 B (4 CPU) | PHP 5.4 | 44.05 req/s
+Raspberry Pi model 2 B (4 CPU) | PHP 5.6 | 73.25 req/s
+Raspberry Pi model 1 B+ (1 CPU) | PHP 5.4 | 7.86 req/s
+MacBook Air i7 (4 CPU, Drupal VM) | PHP 5.5 | 370 req/s
 
 ### `ab` authenticated session test
 
@@ -78,8 +79,9 @@ Percentage of the requests served within a certain time (ms)
 
 **Result**: 3.37 requests/second (30 req/s on MBA i7/Drupal VM)
 
-Device / Specs | Result
--------------- | ------
-Raspberry Pi model 2 B (4 CPU) | 3.37 req/s
-Raspberry Pi model 1 B+ (1 CPU) | 0.58 req/s
-MacBook Air i7 (4 CPU, Drupal VM) | 30 req/s
+Device / Specs | PHP Version | Result
+-------------- | ----------- | ------
+Raspberry Pi model 2 B (4 CPU) | PHP 5.4 | 3.37 req/s
+Raspberry Pi model 2 B (4 CPU) | PHP 5.6 | 5.96 req/s
+Raspberry Pi model 1 B+ (1 CPU) | PHP 5.4 | 0.58 req/s
+MacBook Air i7 (4 CPU, Drupal VM) | PHP 5.5 | 30 req/s
