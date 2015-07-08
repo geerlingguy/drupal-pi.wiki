@@ -26,6 +26,7 @@ Device / Specs | PHP Version | Result
 -------------- | ----------- | ------
 Raspberry Pi model 2 B (4 CPU) | PHP 5.4 | 44.05 req/s
 Raspberry Pi model 2 B (4 CPU) | PHP 5.6 | 73.25 req/s
+Raspberry Pi model 2 B (4 CPU) | PHP 7.0.0 beta1 | 121.01 req/s
 Raspberry Pi model 1 B+ (1 CPU) | PHP 5.4 | 7.86 req/s
 MacBook Air i7 (4 CPU, Drupal VM) | PHP 5.5 | 370 req/s
 
@@ -83,5 +84,6 @@ Device / Specs | PHP Version | Result
 -------------- | ----------- | ------
 Raspberry Pi model 2 B (4 CPU) | PHP 5.4 | 3.37 req/s
 Raspberry Pi model 2 B (4 CPU) | PHP 5.6 | 5.96 req/s
+Raspberry Pi model 2 B (4 CPU) | PHP 7.0.0 beta1 | 10.52 req/s
 Raspberry Pi model 1 B+ (1 CPU) | PHP 5.4 | 0.58 req/s
 MacBook Air i7 (4 CPU, Drupal VM) | PHP 5.5 | 30 req/s
